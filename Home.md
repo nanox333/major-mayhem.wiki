@@ -12,6 +12,12 @@ Welcome to the **Major Mayhem** wiki. Draft a dream team from Counter-Strike Maj
 | [[Achievements]] | How achievements and lifetime stats work |
 | [[Development Setup]] | Running, testing and building locally |
 | [[Data and Sources]] | Where rosters, photos and ratings come from |
+| [[Guess the Pro]] | The second daily |
+| [[Twitch Mode]] | Letting chat draft |
+| [[Glossary]] | CS and game terms |
+| [[Roadmap]] | What's planned |
+| [[Contributing Data]] | Sending roster corrections |
+| [[Balance and Simulation]] | The 9,000-run check and seeding |
 | [[FAQ]] | Quick answers |
 
 The wiki is for players and contributors. The code-level detail lives in [docs/HOW-IT-WORKS.md](https://github.com/nanox333/major-mayhem/blob/main/docs/HOW-IT-WORKS.md).
