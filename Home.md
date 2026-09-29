@@ -16,6 +16,7 @@ Welcome to the **Major Mayhem** wiki. Draft a dream team from Counter-Strike Maj
 | [[Twitch Mode]] | Letting chat draft |
 | [[Glossary]] | CS and game terms |
 | [[Roadmap]] | What's planned |
+| [[UI Ideas]] | Proposed UI changes with mockups |
 | [[Contributing Data]] | Sending roster corrections |
 | [[Balance and Simulation]] | The 9,000-run check and seeding |
 | [[FAQ]] | Quick answers |

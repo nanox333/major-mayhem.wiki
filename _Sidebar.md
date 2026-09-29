@@ -11,6 +11,7 @@
 
 **Project**
 - [[Roadmap]]
+- [[UI Ideas]]
 
 **Contributors**
 - [[Development Setup]]
