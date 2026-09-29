@@ -13,6 +13,16 @@ A gallery of proposed UI changes. Each links to an issue with the full mockup. D
 | Stats | Finish charts in plain CSS | #76 | `screens/Stats.tsx` |
 | Input | Keyboard shortcuts | #77 | `App.tsx` |
 
+## Build order
+Agreed in the [mockups thread](https://github.com/nanox333/major-mayhem/discussions/78):
+1. Bugs: #63, #64
+2. Decision clarity: #65 veto → #69 team strip → #70 pick preview
+3. Results: #66 match reports, with #72 as the bracket entry point
+4. Stats: #67 → #76 charts
+5. Lobby #68, share grid #73
+
+Game values such as comfort and ratings are always labelled as game values, never shown as win probability (see #65).
+
 ## Example: team strip (#69)
 ```
 ┌────┬────┬────┬────┬────┬─────┬─────┐
